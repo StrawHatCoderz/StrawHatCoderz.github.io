@@ -1,0 +1,1 @@
+{{ define "main" }}<section class="card"><h1>Tags</h1><ul>{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ else }}<li>No tags yet.</li>{{ end }}</ul></section>{{ end }}

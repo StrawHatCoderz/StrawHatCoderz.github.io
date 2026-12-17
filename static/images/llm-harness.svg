@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" width="520" height="520" font-family="Helvetica,Arial,sans-serif" text-anchor="middle">
+<title>The LLM sits inside the harness</title>
+<circle cx="260" cy="260" r="250" fill="#2b4f5b" stroke="#8fa3d9" stroke-width="2"/>
+<circle cx="260" cy="310" r="145" fill="#33312f" stroke="#8fa3d9" stroke-width="2"/>
+<text x="260" y="75" fill="#eee" font-size="32" font-weight="bold">Harness</text>
+<text x="260" y="112" fill="#ccc" font-size="19">memory, context, tools,</text>
+<text x="260" y="137" fill="#ccc" font-size="19">files, search</text>
+<text x="260" y="295" fill="#eee" font-size="42" font-weight="bold">LLM</text>
+<text x="260" y="335" fill="#ccc" font-size="19">text in, text out</text>
+</svg>

@@ -1,0 +1,19 @@
+baseURL = "https://example.github.io/"
+languageCode = "en"
+title = "Umar's blog"
+timeZone = "Asia/Kolkata"
+
+[taxonomies]
+tag = "tags"
+
+[params]
+heading = "Welcome to my blog"
+intro = "I'm Umar, a developer in Bangalore. I'm learning AI one layer at a time, building as I go and writing it down here."
+
+# Add your links here: GitHub, LinkedIn, dev.to, Medium...
+# [[params.links]]
+# name = "GitHub"
+# url = "https://github.com/your-username"
+
+[markup.highlight]
+style = "github-dark"

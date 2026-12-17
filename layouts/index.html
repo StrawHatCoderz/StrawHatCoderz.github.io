@@ -1,0 +1,4 @@
+{{ define "main" }}
+<section class="card"><h1>{{ site.Params.heading }}</h1><p>{{ site.Params.intro }}</p></section>
+<section class="card">{{ partial "list.html" (where site.RegularPages "Section" "posts") }}</section>
+{{ end }}
