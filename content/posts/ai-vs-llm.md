@@ -2,7 +2,7 @@
 title: "I thought ChatGPT was a model. Turns out I had no idea."
 date: 2026-12-17
 tags: ["ai", "llm"]
-draft: true
+draft: false
 ---
 
 Someone asked me, "What's the difference between AI and an LLM?"
