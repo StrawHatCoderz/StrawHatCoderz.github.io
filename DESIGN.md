@@ -1,6 +1,6 @@
 # Design rules
 
-Reference: https://blog.jsbarretto.com. Keep it plain. Check any UI change against this list.
+Keep it plain: one column, serif text, dark green-black background (#121714), amber links (#e0a458). Check any UI change against this list.
 
 ## Do not use
 - Icons: Lucide, sparkles, emojis in headings
@@ -8,7 +8,7 @@ Reference: https://blog.jsbarretto.com. Keep it plain. Check any UI change again
 - Colours: purple and black, cream backgrounds (#F4F1EA), rainbow colouring
 - Effects: liquid glass, radial orbs, blurry hero glows, dot grids, dithering
 - Motion: hover animations, animated arrows, pulsing dots, fade-in on scroll
-- Layout: bento grids, three feature/icon cards in a row, terminal windows, new cards beyond the existing panels
+- Layout: bento grids, three feature/icon cards in a row, terminal windows, cards or panels, sidebars
 - Details: eyebrows, pills above headlines, numbered sections, coloured left borders, arrows on buttons, interpuncts, one italic word in a headline
 
 ## Copy
